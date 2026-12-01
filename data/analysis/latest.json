@@ -1,6 +1,6 @@
 {
-  "analyzedAt": "2026-11-30T12:02:07.5282084+00:00",
-  "dataCollectedAt": "2026-11-30T12:02:03.3728914+00:00",
+  "analyzedAt": "2026-12-01T19:43:19.0560107+00:00",
+  "dataCollectedAt": "2026-12-01T19:43:15.5814674+00:00",
   "status": "ok",
   "message": null,
   "swaps": [
@@ -59,43 +59,43 @@
         "last7": null,
         "gamesRemainingThisWeek": null
       },
-      "totalDelta": 8.249623061709737,
+      "totalDelta": 8.282327574453886,
       "impacts": [
         {
           "category": "Pts",
-          "delta": 2.4077289883886843
+          "delta": 2.433519921501921
         },
         {
           "category": "Reb",
-          "delta": 0.3477468167077619
+          "delta": 0.35013770768016317
         },
         {
           "category": "Ast",
-          "delta": 1.1294729725500912
+          "delta": 1.1292017274772475
         },
         {
           "category": "Stl",
-          "delta": 0.9638715122489938
+          "delta": 0.9644793712650476
         },
         {
           "category": "Blk",
-          "delta": -0.5881054285245447
+          "delta": -0.591552297475201
         },
         {
           "category": "Tpm",
-          "delta": 1.6546399853420801
+          "delta": 1.65876175851286
         },
         {
           "category": "Fg",
-          "delta": 2.74536152677254
+          "delta": 2.739793717508975
         },
         {
           "category": "Ft",
-          "delta": 1.3009664166678705
+          "delta": 1.3073406853992127
         },
         {
           "category": "To",
-          "delta": -1.7120597284437384
+          "delta": -1.7093550174163412
         }
       ],
       "risks": []
@@ -108,7 +108,7 @@
         "positions": [
           "G"
         ],
-        "status": "Healthy",
+        "status": "Questionable",
         "season": {
           "games": 18,
           "minutes": 33.444443,
@@ -155,46 +155,48 @@
         "last7": null,
         "gamesRemainingThisWeek": null
       },
-      "totalDelta": 7.588715767230997,
+      "totalDelta": 7.6103136696665095,
       "impacts": [
         {
           "category": "Pts",
-          "delta": 1.2109365923723994
+          "delta": 1.2239078133066743
         },
         {
           "category": "Reb",
-          "delta": 0.5307712258913095
+          "delta": 0.534420478943884
         },
         {
           "category": "Ast",
-          "delta": 0.26596152542453233
+          "delta": 0.2658976542606438
         },
         {
           "category": "Stl",
-          "delta": 2.3895978921857264
+          "delta": 2.391104875850094
         },
         {
           "category": "Blk",
-          "delta": -0.4373091480967159
+          "delta": -0.4398722043980226
         },
         {
           "category": "Tpm",
-          "delta": 0.8441233678858737
+          "delta": 0.8462261123386867
         },
         {
           "category": "Fg",
-          "delta": 1.5946102815497278
+          "delta": 1.5911145244658809
         },
         {
           "category": "Ft",
-          "delta": 0.8028622890537924
+          "delta": 0.8109643118420238
         },
         {
           "category": "To",
-          "delta": 0.38716174096435035
+          "delta": 0.3865501030566446
         }
       ],
-      "risks": []
+      "risks": [
+        "Christian Braun sakatl\u0131k raporunda (Questionable)."
+      ]
     },
     {
       "add": {
@@ -251,39 +253,39 @@
         "last7": null,
         "gamesRemainingThisWeek": null
       },
-      "totalDelta": 6.791386353557993,
+      "totalDelta": 6.822888236641094,
       "impacts": [
         {
           "category": "Pts",
-          "delta": 1.1309690815553541
+          "delta": 1.1430837124279316
         },
         {
           "category": "Reb",
-          "delta": 1.3452307527298284
+          "delta": 1.3544797232680725
         },
         {
           "category": "Ast",
-          "delta": 1.5957690074772837
+          "delta": 1.5953857805287917
         },
         {
           "category": "Stl",
-          "delta": 1.518097555887288
+          "delta": 1.5190549337897035
         },
         {
           "category": "Blk",
-          "delta": -0.407149924583144
+          "delta": -0.4095362185454843
         },
         {
           "category": "Tpm",
-          "delta": 0.5604425455490623
+          "delta": 0.5618386299350747
         },
         {
           "category": "Fg",
-          "delta": 0.5774356263442726
+          "delta": 0.5766749747919819
         },
         {
           "category": "Ft",
-          "delta": 0.4705917085980475
+          "delta": 0.48190670044502215
         },
         {
           "category": "To",
@@ -347,139 +349,139 @@
         "last7": null,
         "gamesRemainingThisWeek": null
       },
-      "totalDelta": 5.372606834073183,
+      "totalDelta": 5.370335948867314,
       "impacts": [
         {
           "category": "Pts",
-          "delta": 0.7430994651390072
+          "delta": 0.7510593429717312
         },
         {
           "category": "Reb",
-          "delta": -0.35820529946801566
+          "delta": -0.3606680964674892
         },
         {
           "category": "Ast",
-          "delta": 2.372929549255638
+          "delta": 2.372359685731602
         },
         {
           "category": "Stl",
-          "delta": -0.481935756124497
+          "delta": -0.48223968563252384
         },
         {
           "category": "Blk",
-          "delta": -0.9758672537056355
+          "delta": -0.9815867835273531
         },
         {
           "category": "Tpm",
-          "delta": 1.061578936385335
+          "delta": 1.064223371197391
         },
         {
           "category": "Fg",
-          "delta": 1.7014993390512623
+          "delta": 1.697136385097817
         },
         {
           "category": "Ft",
-          "delta": 1.663987295002174
+          "delta": 1.6639711645294901
         },
         {
           "category": "To",
-          "delta": -0.35447944146208643
+          "delta": -0.3539194350333507
         }
       ],
       "risks": []
     },
     {
       "add": {
-        "playerId": "4397002",
-        "name": "Ayo Dosunmu",
-        "team": "MIN",
+        "playerId": "4395630",
+        "name": "Devin Vassell",
+        "team": "SA",
         "positions": [
           "G"
         ],
         "status": "Healthy",
         "season": {
-          "games": 21,
-          "minutes": 32.333332,
-          "pts": 19.238094,
-          "reb": 4.3333335,
-          "ast": 3.857143,
-          "stl": 1.3809524,
-          "blk": 0.33333334,
-          "tpm": 2.4285715,
-          "to": 2.3809524,
-          "fgm": 7.4761906,
-          "fga": 14,
-          "ftm": 1.8571428,
-          "fta": 2.0952382
+          "games": 20,
+          "minutes": 30.7,
+          "pts": 11.65,
+          "reb": 3.95,
+          "ast": 3.1,
+          "stl": 1.75,
+          "blk": 0.5,
+          "tpm": 1.8,
+          "to": 0.8,
+          "fgm": 3.9,
+          "fga": 9.95,
+          "ftm": 2.05,
+          "fta": 2.3
         },
         "last14": null,
         "last7": null,
         "gamesRemainingThisWeek": null
       },
       "drop": {
-        "playerId": "2595516",
-        "name": "Norman Powell",
-        "team": "CHI",
+        "playerId": "3147657",
+        "name": "Mikal Bridges",
+        "team": "NY",
         "positions": [
           "G"
         ],
-        "status": "Out",
+        "status": "Healthy",
         "season": {
-          "games": 13,
-          "minutes": 29.461538,
-          "pts": 20.846153,
-          "reb": 2.8461537,
-          "ast": 2.3846154,
-          "stl": 1.3846154,
-          "blk": 0.15384616,
-          "tpm": 2.3076923,
-          "to": 2,
-          "fgm": 6.6153846,
-          "fga": 14.846154,
-          "ftm": 5.3076925,
-          "fta": 6.923077
+          "games": 20,
+          "minutes": 27.45,
+          "pts": 8.7,
+          "reb": 3.7,
+          "ast": 2.3,
+          "stl": 1,
+          "blk": 0.55,
+          "tpm": 1.1,
+          "to": 1.3,
+          "fgm": 3.65,
+          "fga": 8.35,
+          "ftm": 0.3,
+          "fta": 0.4
         },
         "last14": null,
         "last7": null,
         "gamesRemainingThisWeek": null
       },
-      "totalDelta": 5.339446266487885,
+      "totalDelta": 5.280408263496541,
       "impacts": [
         {
           "category": "Pts",
-          "delta": -0.36740707279127705
+          "delta": 0.6812317074065452
         },
         {
           "category": "Reb",
-          "delta": 0.8165714293055494
+          "delta": 0.13821221666000738
         },
         {
           "category": "Ast",
-          "delta": 1.0680972303340486
+          "delta": 0.5801402838286517
         },
         {
           "category": "Stl",
-          "delta": -0.009267985578691906
+          "delta": 1.8988186672371294
         },
         {
           "category": "Blk",
-          "delta": 0.4871879453376078
+          "delta": -0.13651207284849487
         },
         {
           "category": "Tpm",
-          "delta": 0.15054632567096515
+          "delta": 0.8739712021212274
         },
         {
           "category": "Fg",
-          "delta": 2.710644369825631
+          "delta": -1.0344151105733914
         },
         {
           "category": "Ft",
-          "delta": 1.086443111213398
+          "delta": 1.4882905605634003
         },
         {
           "category": "To",
-          "delta": -0.6033690868293464
+          "delta": 0.7906708091014651
         }
       ],
       "risks": []
