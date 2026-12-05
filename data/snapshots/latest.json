@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-04T03:26:51.4159435+00:00",
+  "collectedAt": "2026-12-05T11:00:14.9143469+00:00",
   "source": "espn",
   "status": "ok",
   "league": {
@@ -124,19 +124,19 @@
       ],
       "status": "Healthy",
       "season": {
-        "games": 20,
-        "minutes": 28.75,
-        "pts": 16.45,
-        "reb": 4.95,
-        "ast": 1.75,
-        "stl": 0.5,
-        "blk": 0.75,
-        "tpm": 2.15,
-        "to": 2.1,
-        "fgm": 5.4,
-        "fga": 11.5,
-        "ftm": 3.5,
-        "fta": 4
+        "games": 21,
+        "minutes": 28.761906,
+        "pts": 16.428572,
+        "reb": 4.904762,
+        "ast": 1.8095238,
+        "stl": 0.47619048,
+        "blk": 0.8095238,
+        "tpm": 2.0952382,
+        "to": 2.047619,
+        "fgm": 5.3333335,
+        "fga": 11.666667,
+        "ftm": 3.6666667,
+        "fta": 4.142857
       },
       "last14": null,
       "last7": null,
@@ -396,19 +396,46 @@
       ],
       "status": "Healthy",
       "season": {
-        "games": 21,
-        "minutes": 33.809525,
-        "pts": 17.619047,
-        "reb": 4.571429,
-        "ast": 4.3809524,
-        "stl": 0.7619048,
-        "blk": 1.1428572,
-        "tpm": 2.4285715,
-        "to": 2.6190476,
-        "fgm": 6.4761906,
-        "fga": 13.809524,
-        "ftm": 2.2380953,
-        "fta": 2.8095238
+        "games": 22,
+        "minutes": 33.636364,
+        "pts": 18.09091,
+        "reb": 4.6363635,
+        "ast": 4.5,
+        "stl": 0.72727275,
+        "blk": 1.0909091,
+        "tpm": 2.5454545,
+        "to": 2.6818182,
+        "fgm": 6.681818,
+        "fga": 14.090909,
+        "ftm": 2.1818182,
+        "fta": 2.7272727
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
+      "playerId": "5041955",
+      "name": "Darryn Peterson",
+      "team": "UTAH",
+      "positions": [
+        "G"
+      ],
+      "status": "Healthy",
+      "season": {
+        "games": 23,
+        "minutes": 31.217392,
+        "pts": 16.652174,
+        "reb": 4.347826,
+        "ast": 3.826087,
+        "stl": 1.1304348,
+        "blk": 0.9130435,
+        "tpm": 1.7826087,
+        "to": 2,
+        "fgm": 5.7391305,
+        "fga": 13.913043,
+        "ftm": 3.3913043,
+        "fta": 4.304348
       },
       "last14": null,
       "last7": null,
@@ -436,33 +463,6 @@
         "fga": 12.368421,
         "ftm": 2.368421,
         "fta": 3.4210527
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
-      "playerId": "5041955",
-      "name": "Darryn Peterson",
-      "team": "UTAH",
-      "positions": [
-        "G"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 22,
-        "minutes": 30.90909,
-        "pts": 16.40909,
-        "reb": 4.4545455,
-        "ast": 3.8636363,
-        "stl": 1.1363636,
-        "blk": 0.6818182,
-        "tpm": 1.8181819,
-        "to": 2,
-        "fgm": 5.681818,
-        "fga": 13.818182,
-        "ftm": 3.2272727,
-        "fta": 4.090909
       },
       "last14": null,
       "last7": null,
@@ -550,6 +550,33 @@
       "gamesRemainingThisWeek": null
     },
     {
+      "playerId": "6475",
+      "name": "Klay Thompson",
+      "team": "MIA",
+      "positions": [
+        "G"
+      ],
+      "status": "Healthy",
+      "season": {
+        "games": 20,
+        "minutes": 25,
+        "pts": 14.9,
+        "reb": 1.85,
+        "ast": 2.15,
+        "stl": 0.35,
+        "blk": 0.7,
+        "tpm": 3.8,
+        "to": 0.9,
+        "fgm": 4.95,
+        "fga": 11.8,
+        "ftm": 1.2,
+        "fta": 1.35
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
       "playerId": "4702382",
       "name": "Tristan da Silva",
       "team": "ORL",
@@ -571,33 +598,6 @@
         "fga": 10.833333,
         "ftm": 0.5555556,
         "fta": 0.7777778
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
-      "playerId": "6475",
-      "name": "Klay Thompson",
-      "team": "MIA",
-      "positions": [
-        "G"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 19,
-        "minutes": 24.789474,
-        "pts": 14.736842,
-        "reb": 1.7368422,
-        "ast": 2.2105262,
-        "stl": 0.36842105,
-        "blk": 0.7368421,
-        "tpm": 3.8421052,
-        "to": 0.8947368,
-        "fgm": 4.9473686,
-        "fga": 11.736842,
-        "ftm": 1,
-        "fta": 1.0526316
       },
       "last14": null,
       "last7": null,
@@ -712,33 +712,6 @@
       "gamesRemainingThisWeek": null
     },
     {
-      "playerId": "4397189",
-      "name": "Jalen Smith",
-      "team": "CHI",
-      "positions": [
-        "F"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 17,
-        "minutes": 25.882353,
-        "pts": 14.470589,
-        "reb": 7.4117646,
-        "ast": 2.3529413,
-        "stl": 0.64705884,
-        "blk": 0.9411765,
-        "tpm": 2.2941177,
-        "to": 1.1764706,
-        "fgm": 5.470588,
-        "fga": 10.117647,
-        "ftm": 1.2352941,
-        "fta": 1.5882353
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
       "playerId": "3135045",
       "name": "Grayson Allen",
       "team": "CHA",
@@ -760,6 +733,33 @@
         "fga": 9.5,
         "ftm": 2.75,
         "fta": 2.9375
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
+      "playerId": "4397189",
+      "name": "Jalen Smith",
+      "team": "CHI",
+      "positions": [
+        "F"
+      ],
+      "status": "Healthy",
+      "season": {
+        "games": 18,
+        "minutes": 25.88889,
+        "pts": 14.388889,
+        "reb": 7.5555553,
+        "ast": 2.4444444,
+        "stl": 0.6666667,
+        "blk": 0.9444444,
+        "tpm": 2.2777777,
+        "to": 1.3333334,
+        "fgm": 5.4444447,
+        "fga": 10.055555,
+        "ftm": 1.2222222,
+        "fta": 1.6111112
       },
       "last14": null,
       "last7": null,
@@ -847,33 +847,6 @@
       "gamesRemainingThisWeek": null
     },
     {
-      "playerId": "3995",
-      "name": "Jrue Holiday",
-      "team": "POR",
-      "positions": [
-        "G"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 21,
-        "minutes": 28.095238,
-        "pts": 13.904762,
-        "reb": 3.7619047,
-        "ast": 4.6190476,
-        "stl": 1.2857143,
-        "blk": 0.23809524,
-        "tpm": 2.3809524,
-        "to": 2.047619,
-        "fgm": 4.7619047,
-        "fga": 10.619047,
-        "ftm": 2,
-        "fta": 2.2857144
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
       "playerId": "4065732",
       "name": "De\u0027Andre Hunter",
       "team": "SAC",
@@ -895,6 +868,33 @@
         "fga": 11.105263,
         "ftm": 2.5263157,
         "fta": 3.4210527
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
+      "playerId": "3995",
+      "name": "Jrue Holiday",
+      "team": "POR",
+      "positions": [
+        "G"
+      ],
+      "status": "Questionable",
+      "season": {
+        "games": 22,
+        "minutes": 28.045454,
+        "pts": 13.818182,
+        "reb": 3.8181818,
+        "ast": 4.5454545,
+        "stl": 1.2272727,
+        "blk": 0.22727273,
+        "tpm": 2.3636363,
+        "to": 2.1363637,
+        "fgm": 4.7272725,
+        "fga": 10.681818,
+        "ftm": 2,
+        "fta": 2.2727273
       },
       "last14": null,
       "last7": null,
@@ -1015,7 +1015,7 @@
       "positions": [
         "G"
       ],
-      "status": "Questionable",
+      "status": "Healthy",
       "season": {
         "games": 18,
         "minutes": 29.88889,
@@ -1260,19 +1260,19 @@
       ],
       "status": "Healthy",
       "season": {
-        "games": 18,
-        "minutes": 23.222221,
-        "pts": 12.666667,
-        "reb": 2.6111112,
-        "ast": 1.8888888,
-        "stl": 1.2777778,
-        "blk": 0.16666667,
-        "tpm": 2.3888888,
-        "to": 1.1666666,
-        "fgm": 4.9444447,
-        "fga": 10.277778,
-        "ftm": 0.3888889,
-        "fta": 0.5555556
+        "games": 19,
+        "minutes": 22.842106,
+        "pts": 12.263158,
+        "reb": 2.5789473,
+        "ast": 1.7894737,
+        "stl": 1.2631578,
+        "blk": 0.21052632,
+        "tpm": 2.3157895,
+        "to": 1.1578947,
+        "fgm": 4.7894735,
+        "fga": 10.052631,
+        "ftm": 0.36842105,
+        "fta": 0.5263158
       },
       "last14": null,
       "last7": null,
@@ -1360,6 +1360,33 @@
       "gamesRemainingThisWeek": null
     },
     {
+      "playerId": "4395626",
+      "name": "Tre Jones",
+      "team": "CHI",
+      "positions": [
+        "G"
+      ],
+      "status": "Healthy",
+      "season": {
+        "games": 21,
+        "minutes": 20.238094,
+        "pts": 11.761905,
+        "reb": 2.3809524,
+        "ast": 4.3809524,
+        "stl": 1,
+        "blk": 0.23809524,
+        "tpm": 0.2857143,
+        "to": 1.2380953,
+        "fgm": 4.095238,
+        "fga": 8.523809,
+        "ftm": 3.2857144,
+        "fta": 3.857143
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
       "playerId": "4278562",
       "name": "Paul Reed",
       "team": "DET",
@@ -1408,33 +1435,6 @@
         "fga": 8.2,
         "ftm": 2.6,
         "fta": 3.35
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
-      "playerId": "4395626",
-      "name": "Tre Jones",
-      "team": "CHI",
-      "positions": [
-        "G"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 20,
-        "minutes": 20.35,
-        "pts": 11.7,
-        "reb": 2.3,
-        "ast": 4.55,
-        "stl": 1,
-        "blk": 0.25,
-        "tpm": 0.3,
-        "to": 1.3,
-        "fgm": 4.05,
-        "fga": 8.4,
-        "ftm": 3.3,
-        "fta": 3.85
       },
       "last14": null,
       "last7": null,
@@ -1495,6 +1495,33 @@
       "gamesRemainingThisWeek": null
     },
     {
+      "playerId": "4683678",
+      "name": "Scoot Henderson",
+      "team": "POR",
+      "positions": [
+        "G"
+      ],
+      "status": "Healthy",
+      "season": {
+        "games": 22,
+        "minutes": 24.636364,
+        "pts": 11.545455,
+        "reb": 2.6363637,
+        "ast": 1.9090909,
+        "stl": 0.59090906,
+        "blk": 0.3181818,
+        "tpm": 1.3181819,
+        "to": 1.8181819,
+        "fgm": 3.8181818,
+        "fga": 10.045455,
+        "ftm": 2.590909,
+        "fta": 3.2727273
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
       "playerId": "4592492",
       "name": "Bones Hyland",
       "team": "MIN",
@@ -1522,27 +1549,27 @@
       "gamesRemainingThisWeek": null
     },
     {
-      "playerId": "4601025",
-      "name": "Pelle Larsson",
-      "team": "MIA",
+      "playerId": "4576087",
+      "name": "Peyton Watson",
+      "team": "CLE",
       "positions": [
         "G"
       ],
-      "status": "Questionable",
+      "status": "Healthy",
       "season": {
-        "games": 17,
-        "minutes": 28.647058,
-        "pts": 11.411765,
-        "reb": 3.1176472,
-        "ast": 3.4117646,
-        "stl": 1.117647,
-        "blk": 0.11764706,
-        "tpm": 1.4117647,
-        "to": 2.0588236,
-        "fgm": 3.6470587,
-        "fga": 7.4117646,
-        "ftm": 2.7058823,
-        "fta": 3.0588236
+        "games": 18,
+        "minutes": 27.777779,
+        "pts": 11.388889,
+        "reb": 4.5,
+        "ast": 2.4444444,
+        "stl": 0.7222222,
+        "blk": 1.6666666,
+        "tpm": 1.2222222,
+        "to": 1.7222222,
+        "fgm": 4.2777777,
+        "fga": 10.222222,
+        "ftm": 1.6111112,
+        "fta": 2.5
       },
       "last14": null,
       "last7": null,
@@ -1684,33 +1711,6 @@
       "gamesRemainingThisWeek": null
     },
     {
-      "playerId": "4576087",
-      "name": "Peyton Watson",
-      "team": "CLE",
-      "positions": [
-        "G"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 17,
-        "minutes": 27.764706,
-        "pts": 11,
-        "reb": 4.529412,
-        "ast": 2.4705882,
-        "stl": 0.7058824,
-        "blk": 1.6470588,
-        "tpm": 1.2352941,
-        "to": 1.8235294,
-        "fgm": 4.117647,
-        "fga": 9.941176,
-        "ftm": 1.5294118,
-        "fta": 2.4705882
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
       "playerId": "5105839",
       "name": "Brice Sensabaugh",
       "team": "UTAH",
@@ -1719,19 +1719,19 @@
       ],
       "status": "Healthy",
       "season": {
-        "games": 22,
-        "minutes": 19.272728,
-        "pts": 11,
-        "reb": 3.5454545,
-        "ast": 1.9090909,
-        "stl": 0.45454547,
-        "blk": 0.27272728,
-        "tpm": 1.9090909,
-        "to": 1.5,
-        "fgm": 4.1363635,
-        "fga": 8.818182,
-        "ftm": 0.8181818,
-        "fta": 1
+        "games": 23,
+        "minutes": 19.652174,
+        "pts": 11.043478,
+        "reb": 3.3913043,
+        "ast": 1.9565217,
+        "stl": 0.5652174,
+        "blk": 0.3043478,
+        "tpm": 1.9130435,
+        "to": 1.4782609,
+        "fgm": 4.130435,
+        "fga": 8.869565,
+        "ftm": 0.8695652,
+        "fta": 1.0434783
       },
       "last14": null,
       "last7": null,
@@ -1765,27 +1765,27 @@
       "gamesRemainingThisWeek": null
     },
     {
-      "playerId": "4683678",
-      "name": "Scoot Henderson",
-      "team": "POR",
+      "playerId": "2990984",
+      "name": "Buddy Hield",
+      "team": "CHI",
       "positions": [
         "G"
       ],
       "status": "Healthy",
       "season": {
-        "games": 21,
-        "minutes": 24.238094,
-        "pts": 10.857142,
-        "reb": 2.6190476,
-        "ast": 1.9047619,
-        "stl": 0.5714286,
-        "blk": 0.33333334,
-        "tpm": 1.1904762,
-        "to": 1.7619047,
-        "fgm": 3.5714285,
-        "fga": 9.809524,
-        "ftm": 2.5238094,
-        "fta": 3.2380953
+        "games": 19,
+        "minutes": 20.210526,
+        "pts": 10.842105,
+        "reb": 3.2105262,
+        "ast": 2.1578948,
+        "stl": 0.7368421,
+        "blk": 0.15789473,
+        "tpm": 2.5789473,
+        "to": 1.2105263,
+        "fgm": 4,
+        "fga": 7.894737,
+        "ftm": 0.2631579,
+        "fta": 0.36842105
       },
       "last14": null,
       "last7": null,
@@ -1813,6 +1813,33 @@
         "fga": 8.789474,
         "ftm": 2.4210527,
         "fta": 3.2105262
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
+      "playerId": "4601025",
+      "name": "Pelle Larsson",
+      "team": "MIA",
+      "positions": [
+        "G"
+      ],
+      "status": "Questionable",
+      "season": {
+        "games": 18,
+        "minutes": 28,
+        "pts": 10.777778,
+        "reb": 3,
+        "ast": 3.3333333,
+        "stl": 1.1111112,
+        "blk": 0.11111111,
+        "tpm": 1.3333334,
+        "to": 2,
+        "fgm": 3.4444444,
+        "fga": 7.0555553,
+        "ftm": 2.5555556,
+        "fta": 2.8888888
       },
       "last14": null,
       "last7": null,
@@ -1894,33 +1921,6 @@
         "fga": 9.222222,
         "ftm": 1.6111112,
         "fta": 2.2222223
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
-      "playerId": "2990984",
-      "name": "Buddy Hield",
-      "team": "CHI",
-      "positions": [
-        "G"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 18,
-        "minutes": 19.666666,
-        "pts": 10.5,
-        "reb": 2.9444444,
-        "ast": 2.2222223,
-        "stl": 0.7222222,
-        "blk": 0.16666667,
-        "tpm": 2.4444444,
-        "to": 1.1666666,
-        "fgm": 3.9444444,
-        "fga": 7.9444447,
-        "ftm": 0.16666667,
-        "fta": 0.22222222
       },
       "last14": null,
       "last7": null,
@@ -2014,7 +2014,7 @@
       "positions": [
         "G"
       ],
-      "status": "Healthy",
+      "status": "Questionable",
       "season": {
         "games": 21,
         "minutes": 25.428572,
@@ -2413,6 +2413,33 @@
       "gamesRemainingThisWeek": null
     },
     {
+      "playerId": "4397077",
+      "name": "Jaxson Hayes",
+      "team": "UTAH",
+      "positions": [
+        "C"
+      ],
+      "status": "Healthy",
+      "season": {
+        "games": 19,
+        "minutes": 23.68421,
+        "pts": 9.105263,
+        "reb": 6.6842103,
+        "ast": 1.6315789,
+        "stl": 0.84210527,
+        "blk": 1.0526316,
+        "tpm": 0,
+        "to": 1.2631578,
+        "fgm": 3.4210527,
+        "fga": 5.3157897,
+        "ftm": 2.2631578,
+        "fta": 3.1052632
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
       "playerId": "4711272",
       "name": "Reed Sheppard",
       "team": "HOU",
@@ -2446,7 +2473,7 @@
       "positions": [
         "G"
       ],
-      "status": "Questionable",
+      "status": "Out",
       "season": {
         "games": 21,
         "minutes": 21.047619,
@@ -2521,33 +2548,6 @@
       "gamesRemainingThisWeek": null
     },
     {
-      "playerId": "3059319",
-      "name": "Andrew Wiggins",
-      "team": "MIA",
-      "positions": [
-        "F"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 20,
-        "minutes": 25.6,
-        "pts": 8.8,
-        "reb": 2.85,
-        "ast": 1.6,
-        "stl": 0.6,
-        "blk": 0.75,
-        "tpm": 1.2,
-        "to": 0.85,
-        "fgm": 3.15,
-        "fga": 7.3,
-        "ftm": 1.3,
-        "fta": 1.5
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
       "playerId": "4278580",
       "name": "Sandro Mamukelashvili",
       "team": "LAL",
@@ -2569,6 +2569,33 @@
         "fga": 7.3636365,
         "ftm": 1.1363636,
         "fta": 1.4090909
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
+      "playerId": "3059319",
+      "name": "Andrew Wiggins",
+      "team": "MIA",
+      "positions": [
+        "F"
+      ],
+      "status": "Healthy",
+      "season": {
+        "games": 21,
+        "minutes": 25.238094,
+        "pts": 8.761905,
+        "reb": 2.7619047,
+        "ast": 1.5238096,
+        "stl": 0.61904764,
+        "blk": 0.8095238,
+        "tpm": 1.1904762,
+        "to": 0.8095238,
+        "fgm": 3.0952382,
+        "fga": 7.285714,
+        "ftm": 1.3809524,
+        "fta": 1.6190476
       },
       "last14": null,
       "last7": null,
@@ -2602,33 +2629,6 @@
       "gamesRemainingThisWeek": null
     },
     {
-      "playerId": "4397077",
-      "name": "Jaxson Hayes",
-      "team": "UTAH",
-      "positions": [
-        "C"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 18,
-        "minutes": 23.666666,
-        "pts": 8.722222,
-        "reb": 6.5,
-        "ast": 1.5555556,
-        "stl": 0.7777778,
-        "blk": 1.0555556,
-        "tpm": 0,
-        "to": 1.3333334,
-        "fgm": 3.3333333,
-        "fga": 5.3333335,
-        "ftm": 2.0555556,
-        "fta": 2.8333333
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
       "playerId": "5211175",
       "name": "Zaccharie Risacher",
       "team": "DAL",
@@ -2650,6 +2650,33 @@
         "fga": 7.904762,
         "ftm": 0.61904764,
         "fta": 1.0952381
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
+      "playerId": "5238230",
+      "name": "Tre Johnson",
+      "team": "WSH",
+      "positions": [
+        "G"
+      ],
+      "status": "Healthy",
+      "season": {
+        "games": 20,
+        "minutes": 19.65,
+        "pts": 8.65,
+        "reb": 1.8,
+        "ast": 0.9,
+        "stl": 0.55,
+        "blk": 0.05,
+        "tpm": 1.45,
+        "to": 0.75,
+        "fgm": 3.15,
+        "fga": 8.35,
+        "ftm": 0.9,
+        "fta": 1
       },
       "last14": null,
       "last7": null,
@@ -2710,27 +2737,27 @@
       "gamesRemainingThisWeek": null
     },
     {
-      "playerId": "5023693",
-      "name": "Tyrese Proctor",
+      "playerId": "4066757",
+      "name": "Sam Merrill",
       "team": "CLE",
       "positions": [
         "G"
       ],
       "status": "Healthy",
       "season": {
-        "games": 20,
-        "minutes": 20,
-        "pts": 8.45,
-        "reb": 2.85,
-        "ast": 2.45,
-        "stl": 0.4,
-        "blk": 0.1,
-        "tpm": 1.45,
-        "to": 0.6,
-        "fgm": 3.15,
-        "fga": 6.65,
-        "ftm": 0.7,
-        "fta": 1.05
+        "games": 16,
+        "minutes": 23.5625,
+        "pts": 8.5,
+        "reb": 2.9375,
+        "ast": 1.875,
+        "stl": 1.0625,
+        "blk": 0.1875,
+        "tpm": 1.8125,
+        "to": 0.375,
+        "fgm": 2.75,
+        "fga": 6.6875,
+        "ftm": 1.1875,
+        "fta": 1.375
       },
       "last14": null,
       "last7": null,
@@ -2785,33 +2812,6 @@
         "fga": 5.142857,
         "ftm": 1.4285715,
         "fta": 2.2857144
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
-      "playerId": "5081727",
-      "name": "Sidy Cissoko",
-      "team": "POR",
-      "positions": [
-        "G"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 21,
-        "minutes": 25.666666,
-        "pts": 8.380953,
-        "reb": 3.7619047,
-        "ast": 1.7142857,
-        "stl": 0.71428573,
-        "blk": 0.42857143,
-        "tpm": 1.4285715,
-        "to": 0.6666667,
-        "fgm": 2.7142856,
-        "fga": 6.095238,
-        "ftm": 1.5238096,
-        "fta": 2.047619
       },
       "last14": null,
       "last7": null,
@@ -2899,54 +2899,27 @@
       "gamesRemainingThisWeek": null
     },
     {
-      "playerId": "4066757",
-      "name": "Sam Merrill",
+      "playerId": "5023693",
+      "name": "Tyrese Proctor",
       "team": "CLE",
       "positions": [
         "G"
       ],
       "status": "Healthy",
       "season": {
-        "games": 15,
-        "minutes": 23.666666,
-        "pts": 8.133333,
-        "reb": 2.9333334,
-        "ast": 1.8666667,
-        "stl": 0.8666667,
-        "blk": 0.2,
-        "tpm": 1.8,
-        "to": 0.33333334,
-        "fgm": 2.6,
-        "fga": 6.5333333,
-        "ftm": 1.1333333,
-        "fta": 1.3333334
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
-      "playerId": "4277919",
-      "name": "Mo Bamba",
-      "team": "UTAH",
-      "positions": [
-        "C"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 16,
-        "minutes": 20.25,
-        "pts": 8.125,
-        "reb": 6.5625,
-        "ast": 1,
-        "stl": 0.3125,
-        "blk": 1.625,
-        "tpm": 0.4375,
-        "to": 0.875,
-        "fgm": 3.4375,
-        "fga": 5,
-        "ftm": 0.8125,
-        "fta": 1.4375
+        "games": 21,
+        "minutes": 20.047619,
+        "pts": 8.142858,
+        "reb": 2.7619047,
+        "ast": 2.4285715,
+        "stl": 0.3809524,
+        "blk": 0.0952381,
+        "tpm": 1.3809524,
+        "to": 0.6666667,
+        "fgm": 3.047619,
+        "fga": 6.571429,
+        "ftm": 0.6666667,
+        "fta": 1
       },
       "last14": null,
       "last7": null,
@@ -3001,6 +2974,33 @@
         "fga": 6.4545455,
         "ftm": 0.13636364,
         "fta": 0.18181819
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
+      "playerId": "5081727",
+      "name": "Sidy Cissoko",
+      "team": "POR",
+      "positions": [
+        "G"
+      ],
+      "status": "Healthy",
+      "season": {
+        "games": 22,
+        "minutes": 25.727272,
+        "pts": 8.090909,
+        "reb": 3.7727273,
+        "ast": 1.7272727,
+        "stl": 0.72727275,
+        "blk": 0.4090909,
+        "tpm": 1.3636364,
+        "to": 0.6363636,
+        "fgm": 2.590909,
+        "fga": 6.0454545,
+        "ftm": 1.5454545,
+        "fta": 2.0454545
       },
       "last14": null,
       "last7": null,
@@ -3082,33 +3082,6 @@
         "fga": 6.285714,
         "ftm": 1.0476191,
         "fta": 1.4761904
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
-      "playerId": "5238230",
-      "name": "Tre Johnson",
-      "team": "WSH",
-      "positions": [
-        "G"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 19,
-        "minutes": 19.421053,
-        "pts": 7.9473686,
-        "reb": 1.8421053,
-        "ast": 0.8947368,
-        "stl": 0.5263158,
-        "blk": 0.05263158,
-        "tpm": 1.2105263,
-        "to": 0.7368421,
-        "fgm": 2.8947368,
-        "fga": 7.9473686,
-        "ftm": 0.94736844,
-        "fta": 1.0526316
       },
       "last14": null,
       "last7": null,
@@ -3285,19 +3258,19 @@
       ],
       "status": "Healthy",
       "season": {
-        "games": 15,
-        "minutes": 14.4,
-        "pts": 7.6,
-        "reb": 4.0666666,
-        "ast": 0.6666667,
-        "stl": 0.33333334,
-        "blk": 0.26666668,
-        "tpm": 0.93333334,
-        "to": 0.26666668,
-        "fgm": 2.4,
-        "fga": 5.0666666,
-        "ftm": 1.8666667,
-        "fta": 2.4666667
+        "games": 16,
+        "minutes": 14.5,
+        "pts": 7.5625,
+        "reb": 4.1875,
+        "ast": 0.625,
+        "stl": 0.3125,
+        "blk": 0.3125,
+        "tpm": 0.9375,
+        "to": 0.25,
+        "fgm": 2.375,
+        "fga": 5.125,
+        "ftm": 1.875,
+        "fta": 2.4375
       },
       "last14": null,
       "last7": null,
@@ -3331,27 +3304,27 @@
       "gamesRemainingThisWeek": null
     },
     {
-      "playerId": "4432822",
-      "name": "Isaac Okoro",
-      "team": "CHI",
+      "playerId": "5107157",
+      "name": "Ryan Conwell",
+      "team": "MIA",
       "positions": [
-        "F"
+        "G"
       ],
       "status": "Healthy",
       "season": {
-        "games": 20,
-        "minutes": 25,
-        "pts": 7.45,
-        "reb": 2.75,
-        "ast": 1.75,
-        "stl": 0.7,
-        "blk": 0.4,
-        "tpm": 0.95,
-        "to": 0.8,
-        "fgm": 2.3,
-        "fga": 5.65,
-        "ftm": 1.9,
-        "fta": 2.45
+        "games": 19,
+        "minutes": 19.31579,
+        "pts": 7.4736843,
+        "reb": 2,
+        "ast": 1.5263158,
+        "stl": 0.84210527,
+        "blk": 0.15789473,
+        "tpm": 1.5263158,
+        "to": 0.7368421,
+        "fgm": 2.2631578,
+        "fga": 6.0526314,
+        "ftm": 1.4210526,
+        "fta": 1.6315789
       },
       "last14": null,
       "last7": null,
@@ -3393,19 +3366,46 @@
       ],
       "status": "Healthy",
       "season": {
-        "games": 20,
-        "minutes": 19.2,
-        "pts": 7.3,
-        "reb": 5.5,
-        "ast": 1.3,
-        "stl": 0.75,
-        "blk": 0.35,
-        "tpm": 1.2,
-        "to": 0.85,
-        "fgm": 2.75,
-        "fga": 7.25,
-        "ftm": 0.6,
-        "fta": 0.75
+        "games": 21,
+        "minutes": 19,
+        "pts": 7.3333335,
+        "reb": 5.6190476,
+        "ast": 1.2857143,
+        "stl": 0.7619048,
+        "blk": 0.33333334,
+        "tpm": 1.2380953,
+        "to": 0.85714287,
+        "fgm": 2.7619047,
+        "fga": 7.285714,
+        "ftm": 0.5714286,
+        "fta": 0.71428573
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
+      "playerId": "4432822",
+      "name": "Isaac Okoro",
+      "team": "CHI",
+      "positions": [
+        "F"
+      ],
+      "status": "Healthy",
+      "season": {
+        "games": 21,
+        "minutes": 24.666666,
+        "pts": 7.3333335,
+        "reb": 2.6190476,
+        "ast": 1.8095238,
+        "stl": 0.71428573,
+        "blk": 0.3809524,
+        "tpm": 0.95238096,
+        "to": 0.8095238,
+        "fgm": 2.2857144,
+        "fga": 5.6190476,
+        "ftm": 1.8095238,
+        "fta": 2.3333333
       },
       "last14": null,
       "last7": null,
@@ -3520,33 +3520,6 @@
       "gamesRemainingThisWeek": null
     },
     {
-      "playerId": "5107157",
-      "name": "Ryan Conwell",
-      "team": "MIA",
-      "positions": [
-        "G"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 18,
-        "minutes": 18.88889,
-        "pts": 7.1666665,
-        "reb": 2,
-        "ast": 1.4444444,
-        "stl": 0.8333333,
-        "blk": 0.11111111,
-        "tpm": 1.4444444,
-        "to": 0.7222222,
-        "fgm": 2.2222223,
-        "fga": 6.111111,
-        "ftm": 1.2777778,
-        "fta": 1.4444444
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
       "playerId": "4896372",
       "name": "Walter Clayton Jr.",
       "team": "DAL",
@@ -3568,33 +3541,6 @@
         "fga": 5.8,
         "ftm": 0.95,
         "fta": 1.25
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
-      "playerId": "5104155",
-      "name": "Bilal Coulibaly",
-      "team": "WSH",
-      "positions": [
-        "G"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 20,
-        "minutes": 24.9,
-        "pts": 7.15,
-        "reb": 4.15,
-        "ast": 0.75,
-        "stl": 0.85,
-        "blk": 0.95,
-        "tpm": 0.8,
-        "to": 0.7,
-        "fgm": 2.6,
-        "fga": 5.8,
-        "ftm": 1.15,
-        "fta": 1.55
       },
       "last14": null,
       "last7": null,
@@ -3666,7 +3612,7 @@
         "games": 21,
         "minutes": 25.095238,
         "pts": 6.857143,
-        "reb": 4.095238,
+        "reb": 4.047619,
         "ast": 3.9047618,
         "stl": 1.8095238,
         "blk": 0.47619048,
@@ -3703,6 +3649,33 @@
         "fga": 6.125,
         "ftm": 0.9375,
         "fta": 1.1875
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
+      "playerId": "5104155",
+      "name": "Bilal Coulibaly",
+      "team": "WSH",
+      "positions": [
+        "G"
+      ],
+      "status": "Healthy",
+      "season": {
+        "games": 21,
+        "minutes": 24.619047,
+        "pts": 6.8095236,
+        "reb": 4,
+        "ast": 0.8095238,
+        "stl": 0.8095238,
+        "blk": 0.95238096,
+        "tpm": 0.7619048,
+        "to": 0.6666667,
+        "fgm": 2.4761906,
+        "fga": 5.571429,
+        "ftm": 1.0952381,
+        "fta": 1.4761904
       },
       "last14": null,
       "last7": null,
@@ -3877,7 +3850,7 @@
       "positions": [
         "F"
       ],
-      "status": "Questionable",
+      "status": "Out",
       "season": {
         "games": 15,
         "minutes": 21.933332,
@@ -3973,33 +3946,6 @@
         "fga": 5,
         "ftm": 0.7058824,
         "fta": 0.9411765
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
-      "playerId": "4683766",
-      "name": "Isaiah Collier",
-      "team": "UTAH",
-      "positions": [
-        "G"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 16,
-        "minutes": 15.5625,
-        "pts": 6.4375,
-        "reb": 3.0625,
-        "ast": 4,
-        "stl": 0.375,
-        "blk": 0.0625,
-        "tpm": 0.4375,
-        "to": 1.8125,
-        "fgm": 2.1875,
-        "fga": 4.9375,
-        "ftm": 1.625,
-        "fta": 2.8125
       },
       "last14": null,
       "last7": null,
@@ -4276,6 +4222,33 @@
       "gamesRemainingThisWeek": null
     },
     {
+      "playerId": "5242496",
+      "name": "Noa Essengue",
+      "team": "CHI",
+      "positions": [
+        "F"
+      ],
+      "status": "Healthy",
+      "season": {
+        "games": 20,
+        "minutes": 13.15,
+        "pts": 5.75,
+        "reb": 3.05,
+        "ast": 0.6,
+        "stl": 0.6,
+        "blk": 0.2,
+        "tpm": 0.65,
+        "to": 0.75,
+        "fgm": 2,
+        "fga": 4.45,
+        "ftm": 1.1,
+        "fta": 1.75
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
       "playerId": "4277848",
       "name": "Marvin Bagley III",
       "team": "DEN",
@@ -4351,33 +4324,6 @@
         "fga": 5.5789475,
         "ftm": 1,
         "fta": 1.5263158
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
-      "playerId": "5242496",
-      "name": "Noa Essengue",
-      "team": "CHI",
-      "positions": [
-        "F"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 19,
-        "minutes": 12.526316,
-        "pts": 5.5789475,
-        "reb": 3,
-        "ast": 0.6315789,
-        "stl": 0.5263158,
-        "blk": 0.15789473,
-        "tpm": 0.6315789,
-        "to": 0.68421054,
-        "fgm": 1.8947369,
-        "fga": 4.263158,
-        "ftm": 1.1578947,
-        "fta": 1.8421053
       },
       "last14": null,
       "last7": null,
@@ -5011,7 +4957,7 @@
       "positions": [
         "G"
       ],
-      "status": "Out",
+      "status": "Questionable",
       "season": {
         "games": 20,
         "minutes": 19.9,
@@ -5026,6 +4972,33 @@
         "fga": 3.8,
         "ftm": 0.4,
         "fta": 0.6
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
+      "playerId": "4065663",
+      "name": "Josh Okogie",
+      "team": "UTAH",
+      "positions": [
+        "G"
+      ],
+      "status": "Healthy",
+      "season": {
+        "games": 22,
+        "minutes": 17.90909,
+        "pts": 4.1363635,
+        "reb": 2.6818182,
+        "ast": 0.95454544,
+        "stl": 0.90909094,
+        "blk": 0.18181819,
+        "tpm": 0.6363636,
+        "to": 0.95454544,
+        "fgm": 1.2272727,
+        "fga": 3.8636363,
+        "ftm": 1.0454545,
+        "fta": 1.4090909
       },
       "last14": null,
       "last7": null,
@@ -5080,33 +5053,6 @@
         "fga": 3.8666666,
         "ftm": 0.8,
         "fta": 1.0666667
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
-      "playerId": "4065663",
-      "name": "Josh Okogie",
-      "team": "UTAH",
-      "positions": [
-        "G"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 21,
-        "minutes": 17.952381,
-        "pts": 4.095238,
-        "reb": 2.6666667,
-        "ast": 0.95238096,
-        "stl": 0.85714287,
-        "blk": 0.1904762,
-        "tpm": 0.61904764,
-        "to": 0.9047619,
-        "fgm": 1.1904762,
-        "fga": 3.7142856,
-        "ftm": 1.0952381,
-        "fta": 1.4761904
       },
       "last14": null,
       "last7": null,
@@ -5391,19 +5337,46 @@
       ],
       "status": "Healthy",
       "season": {
-        "games": 21,
-        "minutes": 12.523809,
-        "pts": 3.4761906,
-        "reb": 3.952381,
-        "ast": 0.6666667,
-        "stl": 0.14285715,
-        "blk": 0.2857143,
+        "games": 22,
+        "minutes": 12.409091,
+        "pts": 3.5,
+        "reb": 3.8636363,
+        "ast": 0.6363636,
+        "stl": 0.13636364,
+        "blk": 0.27272728,
         "tpm": 0,
-        "to": 0.52380955,
-        "fgm": 1.6666666,
-        "fga": 2.5238094,
-        "ftm": 0.14285715,
-        "fta": 0.3809524
+        "to": 0.5,
+        "fgm": 1.6818181,
+        "fga": 2.5454545,
+        "ftm": 0.13636364,
+        "fta": 0.45454547
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
+      "playerId": "4431772",
+      "name": "Myron Gardner",
+      "team": "MIA",
+      "positions": [
+        "F"
+      ],
+      "status": "Healthy",
+      "season": {
+        "games": 15,
+        "minutes": 10.133333,
+        "pts": 3.4,
+        "reb": 1.8666667,
+        "ast": 0.6666667,
+        "stl": 0.06666667,
+        "blk": 0.26666668,
+        "tpm": 0.6,
+        "to": 0.6,
+        "fgm": 1.1333333,
+        "fga": 2.2666667,
+        "ftm": 0.53333336,
+        "fta": 0.6666667
       },
       "last14": null,
       "last7": null,
@@ -5464,6 +5437,33 @@
       "gamesRemainingThisWeek": null
     },
     {
+      "playerId": "5144126",
+      "name": "Will Riley",
+      "team": "WSH",
+      "positions": [
+        "G"
+      ],
+      "status": "Healthy",
+      "season": {
+        "games": 19,
+        "minutes": 8.736842,
+        "pts": 3.1052632,
+        "reb": 1,
+        "ast": 0.36842105,
+        "stl": 0.05263158,
+        "blk": 0.05263158,
+        "tpm": 0.31578946,
+        "to": 0.31578946,
+        "fgm": 1.1052631,
+        "fga": 2.5789473,
+        "ftm": 0.57894737,
+        "fta": 0.7894737
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
       "playerId": "4873090",
       "name": "Labaron Philon Jr.",
       "team": "PHI",
@@ -5485,87 +5485,6 @@
         "fga": 3,
         "ftm": 0.1764706,
         "fta": 0.3529412
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
-      "playerId": "4431772",
-      "name": "Myron Gardner",
-      "team": "MIA",
-      "positions": [
-        "F"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 14,
-        "minutes": 9.857142,
-        "pts": 2.9285715,
-        "reb": 2,
-        "ast": 0.71428573,
-        "stl": 0,
-        "blk": 0.2857143,
-        "tpm": 0.5,
-        "to": 0.64285713,
-        "fgm": 0.9285714,
-        "fga": 2,
-        "ftm": 0.5714286,
-        "fta": 0.71428573
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
-      "playerId": "5144126",
-      "name": "Will Riley",
-      "team": "WSH",
-      "positions": [
-        "G"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 18,
-        "minutes": 8.055555,
-        "pts": 2.8888888,
-        "reb": 0.9444444,
-        "ast": 0.2777778,
-        "stl": 0.055555556,
-        "blk": 0.055555556,
-        "tpm": 0.2777778,
-        "to": 0.2777778,
-        "fgm": 1.0555556,
-        "fga": 2.3888888,
-        "ftm": 0.5,
-        "fta": 0.7222222
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
-      "playerId": "4592435",
-      "name": "Branden Carlson",
-      "team": "POR",
-      "positions": [
-        "C"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 15,
-        "minutes": 8.6,
-        "pts": 2.1333334,
-        "reb": 2.1333334,
-        "ast": 0.26666668,
-        "stl": 0,
-        "blk": 0.4,
-        "tpm": 0.13333334,
-        "to": 0.6,
-        "fgm": 0.8666667,
-        "fga": 2,
-        "ftm": 0.26666668,
-        "fta": 0.4
       },
       "last14": null,
       "last7": null,
@@ -5842,27 +5761,27 @@
       "gamesRemainingThisWeek": null
     },
     {
-      "playerId": "4683750",
-      "name": "Jordan Hawkins",
-      "team": "CHI",
+      "playerId": "4277919",
+      "name": "Mo Bamba",
+      "team": "UTAH",
       "positions": [
-        "G"
+        "C"
       ],
       "status": "Healthy",
       "season": {
-        "games": 12,
-        "minutes": 13.916667,
-        "pts": 7.25,
-        "reb": 1.5,
+        "games": 16,
+        "minutes": 20.25,
+        "pts": 8.125,
+        "reb": 6.5625,
         "ast": 1,
-        "stl": 0.33333334,
-        "blk": 0.25,
-        "tpm": 1.4166666,
-        "to": 0.41666666,
-        "fgm": 2.5833333,
-        "fga": 6,
-        "ftm": 0.6666667,
-        "fta": 0.75
+        "stl": 0.3125,
+        "blk": 1.625,
+        "tpm": 0.4375,
+        "to": 0.875,
+        "fgm": 3.4375,
+        "fga": 5,
+        "ftm": 0.8125,
+        "fta": 1.4375
       },
       "last14": null,
       "last7": null,
@@ -5877,19 +5796,73 @@
       ],
       "status": "Healthy",
       "season": {
+        "games": 14,
+        "minutes": 19.714285,
+        "pts": 6.714286,
+        "reb": 3,
+        "ast": 1.2857143,
+        "stl": 0.78571427,
+        "blk": 0.42857143,
+        "tpm": 1.1428572,
+        "to": 1.2142857,
+        "fgm": 2.4285715,
+        "fga": 5.714286,
+        "ftm": 0.71428573,
+        "fta": 0.78571427
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
+      "playerId": "4683750",
+      "name": "Jordan Hawkins",
+      "team": "CHI",
+      "positions": [
+        "G"
+      ],
+      "status": "Healthy",
+      "season": {
         "games": 13,
-        "minutes": 20.153847,
-        "pts": 6.769231,
-        "reb": 3.1538463,
-        "ast": 1.3846154,
-        "stl": 0.7692308,
-        "blk": 0.46153846,
-        "tpm": 1.0769231,
-        "to": 1.0769231,
-        "fgm": 2.4615386,
-        "fga": 5.8461537,
-        "ftm": 0.7692308,
-        "fta": 0.84615386
+        "minutes": 14.384615,
+        "pts": 6.6923075,
+        "reb": 1.4615384,
+        "ast": 1.0769231,
+        "stl": 0.30769232,
+        "blk": 0.23076923,
+        "tpm": 1.3076923,
+        "to": 0.46153846,
+        "fgm": 2.3846154,
+        "fga": 6,
+        "ftm": 0.61538464,
+        "fta": 0.6923077
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
+      "playerId": "4683766",
+      "name": "Isaiah Collier",
+      "team": "UTAH",
+      "positions": [
+        "G"
+      ],
+      "status": "Healthy",
+      "season": {
+        "games": 16,
+        "minutes": 15.5625,
+        "pts": 6.4375,
+        "reb": 3.0625,
+        "ast": 4,
+        "stl": 0.375,
+        "blk": 0.0625,
+        "tpm": 0.4375,
+        "to": 1.8125,
+        "fgm": 2.1875,
+        "fga": 4.9375,
+        "ftm": 1.625,
+        "fta": 2.8125
       },
       "last14": null,
       "last7": null,
@@ -5931,19 +5904,19 @@
       ],
       "status": "Healthy",
       "season": {
-        "games": 12,
-        "minutes": 14,
-        "pts": 5.4166665,
-        "reb": 3.1666667,
-        "ast": 1,
-        "stl": 0.41666666,
-        "blk": 0.5833333,
-        "tpm": 0.41666666,
-        "to": 0.8333333,
-        "fgm": 2.1666667,
-        "fga": 4.9166665,
-        "ftm": 0.6666667,
-        "fta": 0.8333333
+        "games": 13,
+        "minutes": 13.615385,
+        "pts": 5.3076925,
+        "reb": 3.2307692,
+        "ast": 1.0769231,
+        "stl": 0.3846154,
+        "blk": 0.53846157,
+        "tpm": 0.46153846,
+        "to": 0.7692308,
+        "fgm": 2.0769231,
+        "fga": 4.8461537,
+        "ftm": 0.6923077,
+        "fta": 0.9230769
       },
       "last14": null,
       "last7": null,
@@ -5983,7 +5956,7 @@
       "positions": [
         "G"
       ],
-      "status": "Questionable",
+      "status": "Out",
       "season": {
         "games": 13,
         "minutes": 13.769231,
@@ -6058,33 +6031,6 @@
       "gamesRemainingThisWeek": null
     },
     {
-      "playerId": "4684793",
-      "name": "Kyle Filipowski",
-      "team": "UTAH",
-      "positions": [
-        "F"
-      ],
-      "status": "Healthy",
-      "season": {
-        "games": 15,
-        "minutes": 10.266666,
-        "pts": 4.5333333,
-        "reb": 3.4,
-        "ast": 1.1333333,
-        "stl": 0.33333334,
-        "blk": 0.13333334,
-        "tpm": 0.26666668,
-        "to": 1,
-        "fgm": 1.8,
-        "fga": 3.9333334,
-        "ftm": 0.6666667,
-        "fta": 1.4
-      },
-      "last14": null,
-      "last7": null,
-      "gamesRemainingThisWeek": null
-    },
-    {
       "playerId": "4703396",
       "name": "Graham Ike",
       "team": "GS",
@@ -6112,27 +6058,27 @@
       "gamesRemainingThisWeek": null
     },
     {
-      "playerId": "6609",
-      "name": "Khris Middleton",
-      "team": "WSH",
+      "playerId": "4684793",
+      "name": "Kyle Filipowski",
+      "team": "UTAH",
       "positions": [
         "F"
       ],
       "status": "Healthy",
       "season": {
-        "games": 13,
-        "minutes": 16,
-        "pts": 4.1538463,
-        "reb": 1.9230769,
-        "ast": 1.0769231,
-        "stl": 0.3846154,
-        "blk": 0,
-        "tpm": 0.7692308,
-        "to": 0.84615386,
-        "fgm": 1.3846154,
-        "fga": 3.0769231,
-        "ftm": 0.61538464,
-        "fta": 0.84615386
+        "games": 16,
+        "minutes": 10.5,
+        "pts": 4.25,
+        "reb": 3.4375,
+        "ast": 1.0625,
+        "stl": 0.375,
+        "blk": 0.125,
+        "tpm": 0.25,
+        "to": 1.0625,
+        "fgm": 1.6875,
+        "fga": 3.8125,
+        "ftm": 0.625,
+        "fta": 1.3125
       },
       "last14": null,
       "last7": null,
@@ -6187,6 +6133,33 @@
         "fga": 3.9285715,
         "ftm": 0.42857143,
         "fta": 0.64285713
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
+      "playerId": "6609",
+      "name": "Khris Middleton",
+      "team": "WSH",
+      "positions": [
+        "F"
+      ],
+      "status": "Healthy",
+      "season": {
+        "games": 14,
+        "minutes": 15.071428,
+        "pts": 3.857143,
+        "reb": 1.8571428,
+        "ast": 1.0714285,
+        "stl": 0.35714287,
+        "blk": 0,
+        "tpm": 0.71428573,
+        "to": 0.85714287,
+        "fgm": 1.2857143,
+        "fga": 3,
+        "ftm": 0.5714286,
+        "fta": 0.78571427
       },
       "last14": null,
       "last7": null,
@@ -6255,19 +6228,19 @@
       ],
       "status": "Healthy",
       "season": {
-        "games": 12,
-        "minutes": 12.083333,
-        "pts": 3.25,
-        "reb": 2.5,
-        "ast": 1.25,
-        "stl": 0.25,
-        "blk": 0.41666666,
-        "tpm": 0.33333334,
-        "to": 0.5833333,
-        "fgm": 1.4166666,
-        "fga": 3.9166667,
-        "ftm": 0.083333336,
-        "fta": 0.083333336
+        "games": 13,
+        "minutes": 11.461538,
+        "pts": 3.3846154,
+        "reb": 2.3846154,
+        "ast": 1.2307693,
+        "stl": 0.23076923,
+        "blk": 0.3846154,
+        "tpm": 0.3846154,
+        "to": 0.53846157,
+        "fgm": 1.3846154,
+        "fga": 3.7692308,
+        "ftm": 0.23076923,
+        "fta": 0.23076923
       },
       "last14": null,
       "last7": null,
@@ -6355,6 +6328,33 @@
       "gamesRemainingThisWeek": null
     },
     {
+      "playerId": "4592435",
+      "name": "Branden Carlson",
+      "team": "POR",
+      "positions": [
+        "C"
+      ],
+      "status": "Healthy",
+      "season": {
+        "games": 15,
+        "minutes": 8.6,
+        "pts": 2.1333334,
+        "reb": 2.1333334,
+        "ast": 0.26666668,
+        "stl": 0,
+        "blk": 0.4,
+        "tpm": 0.13333334,
+        "to": 0.6,
+        "fgm": 0.8666667,
+        "fga": 2,
+        "ftm": 0.26666668,
+        "fta": 0.4
+      },
+      "last14": null,
+      "last7": null,
+      "gamesRemainingThisWeek": null
+    },
+    {
       "playerId": "4684208",
       "name": "Brooks Barnhizer",
       "team": "OKC",
@@ -6390,19 +6390,19 @@
       ],
       "status": "Healthy",
       "season": {
-        "games": 14,
-        "minutes": 11.5,
-        "pts": 1.9285715,
-        "reb": 2.2857144,
-        "ast": 1.7142857,
-        "stl": 0.42857143,
-        "blk": 0.42857143,
-        "tpm": 0.071428575,
-        "to": 1,
-        "fgm": 0.71428573,
-        "fga": 1.6428572,
-        "ftm": 0.42857143,
-        "fta": 0.42857143
+        "games": 15,
+        "minutes": 10.933333,
+        "pts": 1.8,
+        "reb": 2.2,
+        "ast": 1.6666666,
+        "stl": 0.4,
+        "blk": 0.4,
+        "tpm": 0.06666667,
+        "to": 0.93333334,
+        "fgm": 0.6666667,
+        "fga": 1.5333333,
+        "ftm": 0.4,
+        "fta": 0.4
       },
       "last14": null,
       "last7": null,
