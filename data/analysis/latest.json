@@ -1,6 +1,6 @@
 {
-  "analyzedAt": "2026-12-09T15:15:08.9901758+00:00",
-  "dataCollectedAt": "2026-12-09T15:15:05.4407481+00:00",
+  "analyzedAt": "2026-12-10T17:06:32.8715815+00:00",
+  "dataCollectedAt": "2026-12-10T17:06:29.865083+00:00",
   "status": "ok",
   "message": null,
   "swaps": [
@@ -59,7 +59,7 @@
         "last7": null,
         "gamesRemainingThisWeek": null
       },
-      "totalDelta": 8.078634469160766,
+      "totalDelta": 8.077887480239387,
       "impacts": [
         {
           "category": "Pts",
@@ -87,7 +87,7 @@
         },
         {
           "category": "Fg",
-          "delta": 2.1433233489960934
+          "delta": 2.1425763600747145
         },
         {
           "category": "Ft",
@@ -155,7 +155,7 @@
         "last7": null,
         "gamesRemainingThisWeek": null
       },
-      "totalDelta": 7.712857075632581,
+      "totalDelta": 7.71177785577998,
       "impacts": [
         {
           "category": "Pts",
@@ -183,7 +183,7 @@
         },
         {
           "category": "Fg",
-          "delta": 3.141458802204207
+          "delta": 3.1403795823516063
         },
         {
           "category": "Ft",
@@ -251,7 +251,7 @@
         "last7": null,
         "gamesRemainingThisWeek": null
       },
-      "totalDelta": 7.243038211150226,
+      "totalDelta": 7.241763660413203,
       "impacts": [
         {
           "category": "Pts",
@@ -279,7 +279,7 @@
         },
         {
           "category": "Fg",
-          "delta": 3.6605397314567716
+          "delta": 3.659265180719749
         },
         {
           "category": "Ft",
@@ -347,7 +347,7 @@
         "last7": null,
         "gamesRemainingThisWeek": null
       },
-      "totalDelta": 6.818684065579664,
+      "totalDelta": 6.818324185199557,
       "impacts": [
         {
           "category": "Pts",
@@ -375,7 +375,7 @@
         },
         {
           "category": "Fg",
-          "delta": 1.039978269584381
+          "delta": 1.0396183892042743
         },
         {
           "category": "Ft",
@@ -443,7 +443,7 @@
         "last7": null,
         "gamesRemainingThisWeek": null
       },
-      "totalDelta": 6.6646118353239245,
+      "totalDelta": 6.663480237022474,
       "impacts": [
         {
           "category": "Pts",
@@ -471,7 +471,7 @@
         },
         {
           "category": "Fg",
-          "delta": 3.318372766129607
+          "delta": 3.317241167828157
         },
         {
           "category": "Ft",

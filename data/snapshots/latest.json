@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-09T15:15:05.4407481+00:00",
+  "collectedAt": "2026-12-10T17:06:29.865083+00:00",
   "source": "espn",
   "status": "ok",
   "league": {
@@ -907,7 +907,7 @@
       "positions": [
         "G"
       ],
-      "status": "Questionable",
+      "status": "Out",
       "season": {
         "games": 22,
         "minutes": 28.045454,
@@ -988,7 +988,7 @@
       "positions": [
         "G"
       ],
-      "status": "Healthy",
+      "status": "Questionable",
       "season": {
         "games": 21,
         "minutes": 24.809525,
@@ -1555,7 +1555,7 @@
       "positions": [
         "F"
       ],
-      "status": "Questionable",
+      "status": "Out",
       "season": {
         "games": 21,
         "minutes": 25.190475,
@@ -2716,7 +2716,7 @@
       "positions": [
         "F"
       ],
-      "status": "Questionable",
+      "status": "Out",
       "season": {
         "games": 25,
         "minutes": 23.28,
@@ -3499,7 +3499,7 @@
       "positions": [
         "G"
       ],
-      "status": "Questionable",
+      "status": "Out",
       "season": {
         "games": 22,
         "minutes": 18.363636,
@@ -3580,7 +3580,7 @@
       "positions": [
         "G"
       ],
-      "status": "Healthy",
+      "status": "Questionable",
       "season": {
         "games": 21,
         "minutes": 17.238094,
@@ -4309,7 +4309,7 @@
       "positions": [
         "F"
       ],
-      "status": "Healthy",
+      "status": "Questionable",
       "season": {
         "games": 24,
         "minutes": 17.875,
@@ -5362,7 +5362,7 @@
       "positions": [
         "C"
       ],
-      "status": "Questionable",
+      "status": "Healthy",
       "season": {
         "games": 22,
         "minutes": 12.409091,
@@ -5671,7 +5671,7 @@
         "tpm": 1.7333333,
         "to": 1.2,
         "fgm": 3.6666667,
-        "fga": 7.8,
+        "fga": 7.733333,
         "ftm": 1.5333333,
         "fta": 2
       },
@@ -5725,7 +5725,7 @@
         "tpm": 1.117647,
         "to": 1.1764706,
         "fgm": 2.764706,
-        "fga": 7,
+        "fga": 7.0588236,
         "ftm": 1.4117647,
         "fta": 1.6470588
       },
@@ -5794,7 +5794,7 @@
       "positions": [
         "F"
       ],
-      "status": "Out",
+      "status": "Healthy",
       "season": {
         "games": 15,
         "minutes": 21.933332,
@@ -6280,7 +6280,7 @@
       "positions": [
         "C"
       ],
-      "status": "Healthy",
+      "status": "Questionable",
       "season": {
         "games": 16,
         "minutes": 14.8125,
@@ -6388,7 +6388,7 @@
       "positions": [
         "G"
       ],
-      "status": "Healthy",
+      "status": "Out",
       "season": {
         "games": 16,
         "minutes": 10.3125,
