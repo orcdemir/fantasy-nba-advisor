@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-11T18:31:02.8298699+00:00",
+  "collectedAt": "2026-12-12T17:09:23.4978238+00:00",
   "source": "espn",
   "status": "ok",
   "league": {
@@ -373,7 +373,7 @@
         "minutes": 33.916668,
         "pts": 18.083334,
         "reb": 4.7083335,
-        "ast": 4.4166665,
+        "ast": 4.4583335,
         "stl": 0.8333333,
         "blk": 1.2916666,
         "tpm": 2.625,
@@ -853,7 +853,7 @@
       "positions": [
         "G"
       ],
-      "status": "Questionable",
+      "status": "Out",
       "season": {
         "games": 22,
         "minutes": 28.045454,
@@ -1204,7 +1204,7 @@
       "positions": [
         "F"
       ],
-      "status": "Healthy",
+      "status": "Out",
       "season": {
         "games": 23,
         "minutes": 27.391304,
@@ -1717,7 +1717,7 @@
       "positions": [
         "G"
       ],
-      "status": "Healthy",
+      "status": "Questionable",
       "season": {
         "games": 20,
         "minutes": 27.75,
@@ -2365,7 +2365,7 @@
       "positions": [
         "C"
       ],
-      "status": "Healthy",
+      "status": "Questionable",
       "season": {
         "games": 21,
         "minutes": 17.238094,
@@ -3607,7 +3607,7 @@
       "positions": [
         "G"
       ],
-      "status": "Healthy",
+      "status": "Out",
       "season": {
         "games": 21,
         "minutes": 18,
@@ -5686,7 +5686,7 @@
       "positions": [
         "F"
       ],
-      "status": "Out",
+      "status": "Healthy",
       "season": {
         "games": 15,
         "minutes": 22.266666,
