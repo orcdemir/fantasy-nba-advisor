@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-16T13:39:16.9742779+00:00",
+  "collectedAt": "2026-12-17T08:42:45.3108668+00:00",
   "source": "espn",
   "status": "ok",
   "league": {
@@ -934,7 +934,7 @@
       "positions": [
         "G"
       ],
-      "status": "Questionable",
+      "status": "Out",
       "season": {
         "games": 24,
         "minutes": 28.291666,
@@ -961,7 +961,7 @@
       "positions": [
         "G"
       ],
-      "status": "Questionable",
+      "status": "Out",
       "season": {
         "games": 22,
         "minutes": 24.772728,
@@ -1150,7 +1150,7 @@
       "positions": [
         "G"
       ],
-      "status": "Healthy",
+      "status": "Out",
       "season": {
         "games": 27,
         "minutes": 17.851852,
@@ -1231,7 +1231,7 @@
       "positions": [
         "F"
       ],
-      "status": "Questionable",
+      "status": "Out",
       "season": {
         "games": 23,
         "minutes": 27.391304,
@@ -2230,7 +2230,7 @@
       "positions": [
         "G"
       ],
-      "status": "Healthy",
+      "status": "Out",
       "season": {
         "games": 24,
         "minutes": 23.25,
@@ -2257,7 +2257,7 @@
       "positions": [
         "F"
       ],
-      "status": "Questionable",
+      "status": "Out",
       "season": {
         "games": 20,
         "minutes": 23.45,
@@ -2284,7 +2284,7 @@
       "positions": [
         "F"
       ],
-      "status": "Healthy",
+      "status": "Out",
       "season": {
         "games": 25,
         "minutes": 20.24,
@@ -2500,7 +2500,7 @@
       "positions": [
         "G"
       ],
-      "status": "Healthy",
+      "status": "Questionable",
       "season": {
         "games": 19,
         "minutes": 22.263159,
@@ -2581,7 +2581,7 @@
       "positions": [
         "C"
       ],
-      "status": "Questionable",
+      "status": "Healthy",
       "season": {
         "games": 25,
         "minutes": 25.36,
@@ -2959,7 +2959,7 @@
       "positions": [
         "G"
       ],
-      "status": "Healthy",
+      "status": "Out",
       "season": {
         "games": 19,
         "minutes": 16.789474,
@@ -3580,7 +3580,7 @@
       "positions": [
         "F"
       ],
-      "status": "Questionable",
+      "status": "Out",
       "season": {
         "games": 25,
         "minutes": 19.08,
@@ -4525,7 +4525,7 @@
       "positions": [
         "F"
       ],
-      "status": "Questionable",
+      "status": "Out",
       "season": {
         "games": 25,
         "minutes": 17.48,
@@ -4957,7 +4957,7 @@
       "positions": [
         "F"
       ],
-      "status": "Questionable",
+      "status": "Healthy",
       "season": {
         "games": 20,
         "minutes": 25.95,
@@ -5470,7 +5470,7 @@
       "positions": [
         "G"
       ],
-      "status": "Healthy",
+      "status": "Questionable",
       "season": {
         "games": 20,
         "minutes": 7.75,
@@ -5686,7 +5686,7 @@
       "positions": [
         "G"
       ],
-      "status": "Healthy",
+      "status": "Out",
       "season": {
         "games": 15,
         "minutes": 25.933332,
@@ -5713,7 +5713,7 @@
       "positions": [
         "F"
       ],
-      "status": "Questionable",
+      "status": "Healthy",
       "season": {
         "games": 16,
         "minutes": 31.8125,
@@ -6037,7 +6037,7 @@
       "positions": [
         "F"
       ],
-      "status": "Questionable",
+      "status": "Healthy",
       "season": {
         "games": 16,
         "minutes": 13.75,
@@ -6199,7 +6199,7 @@
       "positions": [
         "C"
       ],
-      "status": "Healthy",
+      "status": "Out",
       "season": {
         "games": 17,
         "minutes": 9.764706,
