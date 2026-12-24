@@ -1,6 +1,6 @@
 {
-  "analyzedAt": "2026-12-23T08:58:20.9922807+00:00",
-  "dataCollectedAt": "2026-12-23T08:58:17.1148967+00:00",
+  "analyzedAt": "2026-12-24T09:08:00.8224288+00:00",
+  "dataCollectedAt": "2026-12-24T09:07:56.8740776+00:00",
   "status": "ok",
   "message": null,
   "swaps": [
@@ -59,43 +59,43 @@
         "last7": null,
         "gamesRemainingThisWeek": null
       },
-      "totalDelta": 4.798113775006698,
+      "totalDelta": 4.801399130344597,
       "impacts": [
         {
           "category": "Pts",
-          "delta": 1.1334343977407733
+          "delta": 1.1300771457653818
         },
         {
           "category": "Reb",
-          "delta": -0.7374229526758446
+          "delta": -0.7339759230451878
         },
         {
           "category": "Ast",
-          "delta": -1.1635079908456216
+          "delta": -1.1602801019771087
         },
         {
           "category": "Stl",
-          "delta": -0.30643005138738366
+          "delta": -0.3057299617114819
         },
         {
           "category": "Blk",
-          "delta": 0.1370656850929192
+          "delta": 0.13683000987097488
         },
         {
           "category": "Tpm",
-          "delta": 0.4685188380738934
+          "delta": 0.4669001854965896
         },
         {
           "category": "Fg",
-          "delta": 2.869446216563059
+          "delta": 2.8584463897703314
         },
         {
           "category": "Ft",
-          "delta": 0.7542787744138899
+          "delta": 0.7759447371756303
         },
         {
           "category": "To",
-          "delta": 1.6427308580310123
+          "delta": 1.6331866489994677
         }
       ],
       "risks": []
@@ -155,43 +155,43 @@
         "last7": null,
         "gamesRemainingThisWeek": null
       },
-      "totalDelta": 4.712171657079834,
+      "totalDelta": 4.740989544784123,
       "impacts": [
         {
           "category": "Pts",
-          "delta": 0.1089175574142256
+          "delta": 0.10859494175555806
         },
         {
           "category": "Reb",
-          "delta": -1.2168394258109607
+          "delta": -1.2111513989583904
         },
         {
           "category": "Ast",
-          "delta": 0.6792973761248562
+          "delta": 0.6774128197178046
         },
         {
           "category": "Stl",
-          "delta": -0.7498353472264621
+          "delta": -0.7481222254786353
         },
         {
           "category": "Blk",
-          "delta": -0.4288829695839408
+          "delta": -0.4281455341785998
         },
         {
           "category": "Tpm",
-          "delta": 0.5026885221035962
+          "delta": 0.5009518191030745
         },
         {
           "category": "Fg",
-          "delta": 2.102446992460121
+          "delta": 2.096078479731465
         },
         {
           "category": "Ft",
-          "delta": 1.7932190694550159
+          "delta": 1.8353726329060949
         },
         {
           "category": "To",
-          "delta": 1.921159882143383
+          "delta": 1.909998010185751
         }
       ],
       "risks": []
@@ -251,43 +251,43 @@
         "last7": null,
         "gamesRemainingThisWeek": null
       },
-      "totalDelta": 4.470287518890337,
+      "totalDelta": 4.477232877537308,
       "impacts": [
         {
           "category": "Pts",
-          "delta": 1.636588595585857
+          "delta": 1.6317409923135497
         },
         {
           "category": "Reb",
-          "delta": 0.25037171281230597
+          "delta": 0.24920136856195318
         },
         {
           "category": "Ast",
-          "delta": 0.4885058769828988
+          "delta": 0.48715062829107836
         },
         {
           "category": "Stl",
-          "delta": 0.3411484787385797
+          "delta": 0.3403690691250869
         },
         {
           "category": "Blk",
-          "delta": -0.5104515263505733
+          "delta": -0.5095738393008721
         },
         {
           "category": "Tpm",
-          "delta": 0.6265649628281422
+          "delta": 0.6244002878791063
         },
         {
           "category": "Fg",
-          "delta": 1.9206093557988149
+          "delta": 1.9124432104475322
         },
         {
           "category": "Ft",
-          "delta": 1.2051048975802094
+          "delta": 1.2210098675801462
         },
         {
           "category": "To",
-          "delta": -1.4881548350858982
+          "delta": -1.4795087073602733
         }
       ],
       "risks": []
@@ -347,43 +347,43 @@
         "last7": null,
         "gamesRemainingThisWeek": null
       },
-      "totalDelta": 4.384345400963474,
+      "totalDelta": 4.416823291976833,
       "impacts": [
         {
           "category": "Pts",
-          "delta": 0.6120717552593093
+          "delta": 0.610258788303726
         },
         {
           "category": "Reb",
-          "delta": -0.22904476032281013
+          "delta": -0.22797410735124946
         },
         {
           "category": "Ast",
-          "delta": 2.3313112439533765
+          "delta": 2.324843549985992
         },
         {
           "category": "Stl",
-          "delta": -0.10225681710049872
+          "delta": -0.10202319464206644
         },
         {
           "category": "Blk",
-          "delta": -1.0764001810274333
+          "delta": -1.0745493833504467
         },
         {
           "category": "Tpm",
-          "delta": 0.660734646857845
+          "delta": 0.6584519214855912
         },
         {
           "category": "Fg",
-          "delta": 1.153610131695877
+          "delta": 1.1500753004086657
         },
         {
           "category": "Ft",
-          "delta": 2.2440451926213356
+          "delta": 2.2804377633106108
         },
         {
           "category": "To",
-          "delta": -1.2097258109735274
+          "delta": -1.20269734617399
         }
       ],
       "risks": []
@@ -443,43 +443,43 @@
         "last7": null,
         "gamesRemainingThisWeek": null
       },
-      "totalDelta": 4.35630329373693,
+      "totalDelta": 4.340331430647601,
       "impacts": [
         {
           "category": "Pts",
-          "delta": -0.023861776794542378
+          "delta": -0.02379109780558686
         },
         {
           "category": "Reb",
-          "delta": 0.14181210628381646
+          "delta": 0.14114921597022834
         },
         {
           "category": "Ast",
-          "delta": -0.3671348376587815
+          "delta": -0.36611630537103945
         },
         {
           "category": "Stl",
-          "delta": 0.8630070245359609
+          "delta": 0.8610353435426221
         },
         {
           "category": "Blk",
-          "delta": 0.2153889376336067
+          "delta": 0.215018590849532
         },
         {
           "category": "Tpm",
-          "delta": -0.2182541664595682
+          "delta": -0.2175001355853789
         },
         {
           "category": "Fg",
-          "delta": 0.9062423878205443
+          "delta": 0.9030306591302109
         },
         {
           "category": "Ft",
-          "delta": -0.09633312471723077
+          "delta": -0.0908767980066566
         },
         {
           "category": "To",
-          "delta": 2.9354367430931254
+          "delta": 2.9183819579236694
         }
       ],
       "risks": []
